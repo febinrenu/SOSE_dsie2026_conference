@@ -2,7 +2,7 @@
 
 This repository holds the code, data and manuscript for our DSIE 2026 paper (IOS Press, *Frontiers in Artificial Intelligence and Applications*).
 
-**Authors:** Febin K Renu (corresponding author, febink@karunya.edu.in), Johann Shoni George, Rishi Jayanath A, Adwaith Sajikumar and G. Naveen Sundar.
+**Authors:** Febin K Renu (corresponding author, febink@karunya.edu.in), Johann Shoni George, Rishi Jayanath A, Adwaith Sajikumar, G. Naveen Sundar and D. Narmadha.
 Department of Computer Science and Engineering, Karunya Institute of Technology and Sciences, Coimbatore, India.
 
 ## In short
@@ -52,3 +52,12 @@ Every number in the paper is read from `results/numbers.json`; none is typed by 
 ## Status of the benchmark values
 
 The plant parameters are illustrative engineering values of realistic magnitude, not measurements from a specific factory. Supplementary material S1 (`paper/Supplement_S1.md`) lists every equation, parameter, objective weight, hazard rate and random seed.
+
+## Licence
+
+- **Source code** (`code/` and every `*.py` file): MIT License, see [`LICENSE`](LICENSE).
+- **Data, figures, manuscript, supplement, proposal and documentation**: Creative Commons Attribution 4.0 International, see [`LICENSE-CC-BY-4.0.md`](LICENSE-CC-BY-4.0.md).
+
+## Citation
+
+GitHub's "Cite this repository" button and [`CITATION.cff`](CITATION.cff) give the citation for this repository. Every release is archived on Zenodo with a DOI.

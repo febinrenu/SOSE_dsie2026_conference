@@ -1,0 +1,27 @@
+{
+  "title": "Beyond Failure Prevention: Reserve-Constrained Operating-Mode Planning for Smart Manufacturing under Compound Utility Disruptions — code, data and manuscript (DSIE 2026)",
+  "upload_type": "software",
+  "description": "<p>Code, raw experimental results and manuscript for the DSIE 2026 paper <em>Beyond Failure Prevention: Reserve-Constrained Operating-Mode Planning for Smart Manufacturing under Compound Utility Disruptions</em>.</p><p>When electricity, cooling, compressed air and material supply fail together, a plant has to choose which functions to keep running while it stays able to stop its machines safely. The repository contains a non-anticipative scenario-tree MILP with timed purge and warm-up modes, coupled utilities and a linear safe-reachability reserve. It also contains an independent simulator, a molding-plant benchmark with seven baseline policies, experiments E0–E7 with all raw results, the pre-registered protocol with dated deviations, supplementary material S1, and scripts that regenerate every number and figure in the paper.</p><p>Licences: source code under MIT; data, figures, manuscript and documentation under CC BY 4.0 (see LICENSE and LICENSE-CC-BY-4.0.md).</p>",
+  "creators": [
+    {"name": "Renu, Febin K", "affiliation": "Karunya Institute of Technology and Sciences"},
+    {"name": "George, Johann Shoni", "affiliation": "Karunya Institute of Technology and Sciences"},
+    {"name": "A, Rishi Jayanath", "affiliation": "Karunya Institute of Technology and Sciences"},
+    {"name": "Sajikumar, Adwaith", "affiliation": "Karunya Institute of Technology and Sciences"},
+    {"name": "Sundar, G. Naveen", "affiliation": "Karunya Institute of Technology and Sciences"},
+    {"name": "Narmadha, D.", "affiliation": "Karunya Institute of Technology and Sciences"}
+  ],
+  "keywords": [
+    "intelligent manufacturing",
+    "graceful degradation",
+    "operational resilience",
+    "safe reachability",
+    "stochastic programming",
+    "scenario-tree MILP",
+    "injection molding",
+    "power rationing"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0"
+}

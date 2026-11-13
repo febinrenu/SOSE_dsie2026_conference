@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Beyond Failure Prevention: Reserve-Constrained Operating-Mode Planning for Smart Manufacturing under Compound Utility Disruptions — code, data and manuscript (DSIE 2026)"
+type: software
+version: "1.0"
+date-released: 2026-11-14
+license: MIT
+repository-code: "https://github.com/febinrenu/SOSE_dsie2026_conference"
+authors:
+  - family-names: Renu
+    given-names: Febin K
+    email: febink@karunya.edu.in
+    affiliation: Karunya Institute of Technology and Sciences
+  - family-names: George
+    given-names: Johann Shoni
+    affiliation: Karunya Institute of Technology and Sciences
+  - family-names: A
+    given-names: Rishi Jayanath
+    affiliation: Karunya Institute of Technology and Sciences
+  - family-names: Sajikumar
+    given-names: Adwaith
+    affiliation: Karunya Institute of Technology and Sciences
+  - family-names: Sundar
+    given-names: G. Naveen
+    affiliation: Karunya Institute of Technology and Sciences
+  - family-names: Narmadha
+    given-names: D.
+    affiliation: Karunya Institute of Technology and Sciences
+keywords:
+  - intelligent manufacturing
+  - operational resilience
+  - safe reachability
+  - stochastic programming
+  - injection molding

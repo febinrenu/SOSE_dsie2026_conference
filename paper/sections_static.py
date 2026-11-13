@@ -6,7 +6,7 @@ TITLE = ("Beyond Failure Prevention: Reserve-Constrained Operating-Mode Planning
          "Smart Manufacturing under Compound Utility Disruptions")
 AUTHORS = [("Febin K RENU", "", True), ("Johann Shoni GEORGE", "", False),
            ("Rishi Jayanath A", "", False), ("Adwaith SAJIKUMAR", "", False),
-           ("G. Naveen SUNDAR", "", False)]
+           ("G. Naveen SUNDAR", "", False), ("D. NARMADHA", "", False)]
 AFFILS = [("", "Department of Computer Science and Engineering, Karunya Institute of "
                "Technology and Sciences, Coimbatore, India")]
 CORRESPONDING = ("Corresponding author: Febin K Renu, Department of Computer Science and "

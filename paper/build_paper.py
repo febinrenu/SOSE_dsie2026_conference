@@ -28,7 +28,7 @@ P.references()
 # document properties (the template carries its own author and a placeholder title)
 cp = P.doc.core_properties
 cp.title = S.TITLE
-cp.author = "Febin K Renu, Johann Shoni George, Rishi Jayanath A, Adwaith Sajikumar, G. Naveen Sundar"
+cp.author = "Febin K Renu, Johann Shoni George, Rishi Jayanath A, Adwaith Sajikumar, G. Naveen Sundar, D. Narmadha"
 cp.last_modified_by = "Febin K Renu"
 cp.keywords = S.KEYWORDS
 cp.subject = "DSIE 2026"
