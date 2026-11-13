@@ -1,0 +1,118 @@
+540 tasks
+  20/540 tasks, 110s
+  40/540 tasks, 239s
+  60/540 tasks, 356s
+  80/540 tasks, 455s
+  100/540 tasks, 598s
+  120/540 tasks, 706s
+  140/540 tasks, 810s
+  160/540 tasks, 914s
+  180/540 tasks, 1050s
+  200/540 tasks, 1181s
+  220/540 tasks, 1292s
+  240/540 tasks, 1399s
+  260/540 tasks, 1499s
+  280/540 tasks, 1647s
+  300/540 tasks, 1754s
+  320/540 tasks, 1854s
+  340/540 tasks, 1961s
+  360/540 tasks, 2080s
+  380/540 tasks, 2204s
+  400/540 tasks, 2323s
+  420/540 tasks, 2429s
+  440/540 tasks, 2534s
+  460/540 tasks, 2665s
+  480/540 tasks, 2787s
+  500/540 tasks, 2888s
+  520/540 tasks, 3008s
+  540/540 tasks, 3167s
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1000, 'runtime': 10.018383699993137, 'solver': 10.01359859999502, 'status': 1, 'nvars': 1763, 'nint': 368, 'nrows': 1071, 'nodes': 46}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1000, 'runtime': 10.035487700020894, 'solver': 10.024658200039994, 'status': 1, 'nvars': 3865, 'nint': 808, 'nrows': 2348, 'nodes': 101}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1001, 'runtime': 7.097056899976451, 'solver': 7.091025999980047, 'status': 0, 'nvars': 2107, 'nint': 440, 'nrows': 1280, 'nodes': 55}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1001, 'runtime': 10.049878899997566, 'solver': 10.036616199999116, 'status': 1, 'nvars': 5311, 'nint': 1112, 'nrows': 3224, 'nodes': 139}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1002, 'runtime': 7.271827200020198, 'solver': 7.265610200003721, 'status': 0, 'nvars': 2451, 'nint': 512, 'nrows': 1489, 'nodes': 64}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1002, 'runtime': 10.061463799967896, 'solver': 10.037432799988892, 'status': 1, 'nvars': 6455, 'nint': 1352, 'nrows': 3918, 'nodes': 169}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1003, 'runtime': 10.01294779998716, 'solver': 10.008131799986586, 'status': 1, 'nvars': 1613, 'nint': 336, 'nrows': 981, 'nodes': 42}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1003, 'runtime': 10.025328300020192, 'solver': 10.016133299970534, 'status': 1, 'nvars': 3447, 'nint': 720, 'nrows': 2095, 'nodes': 90}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1004, 'runtime': 10.034534299978986, 'solver': 10.02589499996975, 'status': 1, 'nvars': 2871, 'nint': 600, 'nrows': 1744, 'nodes': 75}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1004, 'runtime': 10.108681500016246, 'solver': 10.085996299982071, 'status': 1, 'nvars': 7711, 'nint': 1616, 'nrows': 4679, 'nodes': 202}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1005, 'runtime': 4.677743499982171, 'solver': 4.6742337999749, 'status': 0, 'nvars': 1191, 'nint': 248, 'nrows': 724, 'nodes': 31}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1005, 'runtime': 10.018758100050036, 'solver': 10.010781099961605, 'status': 1, 'nvars': 2911, 'nint': 608, 'nrows': 1769, 'nodes': 76}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1006, 'runtime': 10.01641549996566, 'solver': 10.010214800015092, 'status': 1, 'nvars': 1803, 'nint': 376, 'nrows': 1096, 'nodes': 47}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1006, 'runtime': 10.032926600018982, 'solver': 10.023359999991953, 'status': 1, 'nvars': 3561, 'nint': 744, 'nrows': 2164, 'nodes': 93}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1007, 'runtime': 5.12866370001575, 'solver': 5.123198400018737, 'status': 0, 'nvars': 2031, 'nint': 424, 'nrows': 1234, 'nodes': 53}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1007, 'runtime': 10.044955000048503, 'solver': 10.030518800020218, 'status': 1, 'nvars': 5233, 'nint': 1096, 'nrows': 3176, 'nodes': 137}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1008, 'runtime': 4.350049400003627, 'solver': 4.346423499984667, 'status': 0, 'nvars': 1269, 'nint': 264, 'nrows': 772, 'nodes': 33}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1008, 'runtime': 10.01872569997795, 'solver': 10.011065500031691, 'status': 1, 'nvars': 2797, 'nint': 584, 'nrows': 1700, 'nodes': 73}
+{'machines': 4, 'H': 16, 'K': 6, 'seed': 1009, 'runtime': 9.073917099973187, 'solver': 9.066725299984682, 'status': 0, 'nvars': 2795, 'nint': 584, 'nrows': 1698, 'nodes': 73}
+{'machines': 4, 'H': 24, 'K': 10, 'seed': 1009, 'runtime': 10.10490660002688, 'solver': 10.087481700000353, 'status': 1, 'nvars': 7291, 'nint': 1528, 'nrows': 4424, 'nodes': 191}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1000, 'runtime': 10.013278600003105, 'solver': 10.008424699946772, 'status': 1, 'nvars': 1763, 'nint': 368, 'nrows': 1071, 'nodes': 46}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1000, 'runtime': 10.034801099973265, 'solver': 10.024316800001543, 'status': 1, 'nvars': 3865, 'nint': 808, 'nrows': 2348, 'nodes': 101}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1001, 'runtime': 2.334102399996482, 'solver': 2.328636699996423, 'status': 0, 'nvars': 2107, 'nint': 440, 'nrows': 1280, 'nodes': 55}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1001, 'runtime': 10.035681800043676, 'solver': 10.021916300000157, 'status': 1, 'nvars': 5311, 'nint': 1112, 'nrows': 3224, 'nodes': 139}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1002, 'runtime': 3.606906100001652, 'solver': 3.6002998999902047, 'status': 0, 'nvars': 2451, 'nint': 512, 'nrows': 1489, 'nodes': 64}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1002, 'runtime': 10.059520099952351, 'solver': 10.043834599957336, 'status': 1, 'nvars': 6455, 'nint': 1352, 'nrows': 3918, 'nodes': 169}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1003, 'runtime': 8.379045800014865, 'solver': 8.374631499988027, 'status': 0, 'nvars': 1613, 'nint': 336, 'nrows': 981, 'nodes': 42}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1003, 'runtime': 6.9700587000115775, 'solver': 6.960836100042798, 'status': 0, 'nvars': 3447, 'nint': 720, 'nrows': 2095, 'nodes': 90}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1004, 'runtime': 8.529350099968724, 'solver': 8.522472299984656, 'status': 0, 'nvars': 2871, 'nint': 600, 'nrows': 1744, 'nodes': 75}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1004, 'runtime': 10.045392900006846, 'solver': 10.02708959998563, 'status': 1, 'nvars': 7711, 'nint': 1616, 'nrows': 4679, 'nodes': 202}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1005, 'runtime': 2.6939781999681145, 'solver': 2.690537599963136, 'status': 0, 'nvars': 1191, 'nint': 248, 'nrows': 724, 'nodes': 31}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1005, 'runtime': 10.02678219997324, 'solver': 10.018663400027435, 'status': 1, 'nvars': 2911, 'nint': 608, 'nrows': 1769, 'nodes': 76}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1006, 'runtime': 8.415078399993945, 'solver': 8.410432500008028, 'status': 0, 'nvars': 1803, 'nint': 376, 'nrows': 1096, 'nodes': 47}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1006, 'runtime': 10.028131700004451, 'solver': 10.018413300043903, 'status': 1, 'nvars': 3561, 'nint': 744, 'nrows': 2164, 'nodes': 93}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1007, 'runtime': 6.0559465999831446, 'solver': 6.048370900040027, 'status': 0, 'nvars': 2031, 'nint': 424, 'nrows': 1234, 'nodes': 53}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1007, 'runtime': 10.031659000029322, 'solver': 10.018054699990898, 'status': 1, 'nvars': 5233, 'nint': 1096, 'nrows': 3176, 'nodes': 137}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1008, 'runtime': 3.318583700049203, 'solver': 3.3150352999800816, 'status': 0, 'nvars': 1269, 'nint': 264, 'nrows': 772, 'nodes': 33}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1008, 'runtime': 9.984973500017077, 'solver': 9.977591300033964, 'status': 0, 'nvars': 2797, 'nint': 584, 'nrows': 1700, 'nodes': 73}
+{'machines': 8, 'H': 16, 'K': 6, 'seed': 1009, 'runtime': 4.441568400012329, 'solver': 4.4345341000007465, 'status': 0, 'nvars': 2795, 'nint': 584, 'nrows': 1698, 'nodes': 73}
+{'machines': 8, 'H': 24, 'K': 10, 'seed': 1009, 'runtime': 10.051045699976385, 'solver': 10.03247099998407, 'status': 1, 'nvars': 7291, 'nint': 1528, 'nrows': 4424, 'nodes': 191}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1000, 'runtime': 10.012787799991202, 'solver': 10.007980499998666, 'status': 1, 'nvars': 1763, 'nint': 368, 'nrows': 1071, 'nodes': 46}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1000, 'runtime': 10.041985600022599, 'solver': 10.031845000048634, 'status': 1, 'nvars': 3865, 'nint': 808, 'nrows': 2348, 'nodes': 101}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1001, 'runtime': 2.1117851000162773, 'solver': 2.1062939999974333, 'status': 0, 'nvars': 2107, 'nint': 440, 'nrows': 1280, 'nodes': 55}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1001, 'runtime': 10.033261699951254, 'solver': 10.02007989998674, 'status': 1, 'nvars': 5311, 'nint': 1112, 'nrows': 3224, 'nodes': 139}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1002, 'runtime': 4.5580341999884695, 'solver': 4.55042179999873, 'status': 0, 'nvars': 2451, 'nint': 512, 'nrows': 1489, 'nodes': 64}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1002, 'runtime': 10.049977299990132, 'solver': 10.033800700039137, 'status': 1, 'nvars': 6455, 'nint': 1352, 'nrows': 3918, 'nodes': 169}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1003, 'runtime': 9.259282500017434, 'solver': 9.254787800018676, 'status': 0, 'nvars': 1613, 'nint': 336, 'nrows': 981, 'nodes': 42}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1003, 'runtime': 7.001437300001271, 'solver': 6.975879599980544, 'status': 0, 'nvars': 3447, 'nint': 720, 'nrows': 2095, 'nodes': 90}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1004, 'runtime': 10.02169879997382, 'solver': 10.014079000044148, 'status': 1, 'nvars': 2871, 'nint': 600, 'nrows': 1744, 'nodes': 75}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1004, 'runtime': 10.051966099999845, 'solver': 10.032635500014294, 'status': 1, 'nvars': 7711, 'nint': 1616, 'nrows': 4679, 'nodes': 202}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1005, 'runtime': 2.657928099972196, 'solver': 2.6541231999872252, 'status': 0, 'nvars': 1191, 'nint': 248, 'nrows': 724, 'nodes': 31}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1005, 'runtime': 10.020672800019383, 'solver': 10.012523999961559, 'status': 1, 'nvars': 2911, 'nint': 608, 'nrows': 1769, 'nodes': 76}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1006, 'runtime': 7.554427700000815, 'solver': 7.549559899955057, 'status': 0, 'nvars': 1803, 'nint': 376, 'nrows': 1096, 'nodes': 47}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1006, 'runtime': 10.036612799973227, 'solver': 10.027115700009745, 'status': 1, 'nvars': 3561, 'nint': 744, 'nrows': 2164, 'nodes': 93}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1007, 'runtime': 10.015107000013813, 'solver': 10.009687000012491, 'status': 1, 'nvars': 2031, 'nint': 424, 'nrows': 1234, 'nodes': 53}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1007, 'runtime': 10.035399199987296, 'solver': 10.019590700045228, 'status': 1, 'nvars': 5233, 'nint': 1096, 'nrows': 3176, 'nodes': 137}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1008, 'runtime': 1.6373804999748245, 'solver': 1.633771299966611, 'status': 0, 'nvars': 1269, 'nint': 264, 'nrows': 772, 'nodes': 33}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1008, 'runtime': 10.020979299966712, 'solver': 10.013905200001318, 'status': 1, 'nvars': 2797, 'nint': 584, 'nrows': 1700, 'nodes': 73}
+{'machines': 16, 'H': 16, 'K': 6, 'seed': 1009, 'runtime': 3.259169999975711, 'solver': 3.2517997000250034, 'status': 0, 'nvars': 2795, 'nint': 584, 'nrows': 1698, 'nodes': 73}
+{'machines': 16, 'H': 24, 'K': 10, 'seed': 1009, 'runtime': 10.041875700000674, 'solver': 10.024662499956321, 'status': 1, 'nvars': 7291, 'nint': 1528, 'nrows': 4424, 'nodes': 191}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1000, 'runtime': 10.013401800009888, 'solver': 10.008628499985207, 'status': 1, 'nvars': 1763, 'nint': 368, 'nrows': 1071, 'nodes': 46}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1000, 'runtime': 10.02710379997734, 'solver': 10.017316999961622, 'status': 1, 'nvars': 3865, 'nint': 808, 'nrows': 2348, 'nodes': 101}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1001, 'runtime': 4.704636599984951, 'solver': 4.695970100001432, 'status': 0, 'nvars': 2107, 'nint': 440, 'nrows': 1280, 'nodes': 55}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1001, 'runtime': 10.035964900045656, 'solver': 10.023196299967822, 'status': 1, 'nvars': 5311, 'nint': 1112, 'nrows': 3224, 'nodes': 139}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1002, 'runtime': 4.65778050001245, 'solver': 4.651566099957563, 'status': 0, 'nvars': 2451, 'nint': 512, 'nrows': 1489, 'nodes': 64}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1002, 'runtime': 10.038690700021107, 'solver': 10.022771099989768, 'status': 1, 'nvars': 6455, 'nint': 1352, 'nrows': 3918, 'nodes': 169}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1003, 'runtime': 7.197324999957345, 'solver': 7.192769000015687, 'status': 0, 'nvars': 1613, 'nint': 336, 'nrows': 981, 'nodes': 42}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1003, 'runtime': 10.022359199996572, 'solver': 10.013273300020956, 'status': 1, 'nvars': 3447, 'nint': 720, 'nrows': 2095, 'nodes': 90}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1004, 'runtime': 7.868294799991418, 'solver': 7.8608559999847785, 'status': 0, 'nvars': 2871, 'nint': 600, 'nrows': 1744, 'nodes': 75}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1004, 'runtime': 10.108361200022046, 'solver': 10.088208999950439, 'status': 1, 'nvars': 7711, 'nint': 1616, 'nrows': 4679, 'nodes': 202}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1005, 'runtime': 2.248122399963904, 'solver': 2.2447722000069916, 'status': 0, 'nvars': 1191, 'nint': 248, 'nrows': 724, 'nodes': 31}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1005, 'runtime': 10.021231099963188, 'solver': 10.012778999982402, 'status': 1, 'nvars': 2911, 'nint': 608, 'nrows': 1769, 'nodes': 76}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1006, 'runtime': 6.698596300033387, 'solver': 6.693061399972066, 'status': 0, 'nvars': 1803, 'nint': 376, 'nrows': 1096, 'nodes': 47}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1006, 'runtime': 10.028174999984913, 'solver': 10.01842720003333, 'status': 1, 'nvars': 3561, 'nint': 744, 'nrows': 2164, 'nodes': 93}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1007, 'runtime': 5.970103100000415, 'solver': 5.964728600054514, 'status': 0, 'nvars': 2031, 'nint': 424, 'nrows': 1234, 'nodes': 53}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1007, 'runtime': 10.041840700025205, 'solver': 10.027930200041737, 'status': 1, 'nvars': 5233, 'nint': 1096, 'nrows': 3176, 'nodes': 137}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1008, 'runtime': 1.8735158999916166, 'solver': 1.8692051999969408, 'status': 0, 'nvars': 1269, 'nint': 264, 'nrows': 772, 'nodes': 33}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1008, 'runtime': 10.019058200006839, 'solver': 10.011249499977566, 'status': 1, 'nvars': 2797, 'nint': 584, 'nrows': 1700, 'nodes': 73}
+{'machines': 32, 'H': 16, 'K': 6, 'seed': 1009, 'runtime': 3.472125699976459, 'solver': 3.4653849999886006, 'status': 0, 'nvars': 2795, 'nint': 584, 'nrows': 1698, 'nodes': 73}
+{'machines': 32, 'H': 24, 'K': 10, 'seed': 1009, 'runtime': 10.078801099967677, 'solver': 10.0619109000545, 'status': 1, 'nvars': 7291, 'nint': 1528, 'nrows': 4424, 'nodes': 191}
+done

@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# Third-party conference template and instructions (not redistributed)
+dsie_paper_format.docx
+dsie_Instructions.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

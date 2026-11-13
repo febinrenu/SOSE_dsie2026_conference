@@ -1,0 +1,8 @@
+case,eB,eC,hand_kWh,trips,base_served,reached_safe,expected,as_expected
+"1 hot machine, battery and tank exactly at reserve",19.474,3.5,19.473684210526315,0,True,True,safe,True
+"1 hot machine, battery 3 kWh short (base load lost late)",16.474,3.5,,0,False,True,violation,True
+"1 hot machine, battery 15 kWh short (purge cannot finish)",4.474,3.5,,1,False,False,violation,True
+"1 hot machine, tank 0.5 kWh_th short of 2*(6+1)*0.25 = 3.5",19.474,3.0,3.5,1,True,False,violation,True
+"4 hot machines, exactly at reserve",38.421,14.0,38.422,0,True,True,safe,True
+"warm-up just started, run-2 reserve exactly met",16.842,4.25,16.842315789473684,0,False,True,violation,True
+"warm-up just started, corrected reserve exactly met",33.684,4.25,33.684526315789476,0,True,True,safe,True

@@ -1,0 +1,5 @@
+B4 min readiness margin without outage: -2.79 at t = 71 -> outage starts at t = 72
+B2 {'trips': 0, 'fillA': 1.0, 'fillB': 0.819, 'fuel_L': 80.0, 'hvac_shed_steps': 61, 'min_reserve_margin': 30.892}
+B4 {'trips': 4, 'fillA': 0.986, 'fillB': 0.964, 'fuel_L': 80.0, 'hvac_shed_steps': 50, 'min_reserve_margin': -24.543}
+P {'trips': 0, 'fillA': 0.896, 'fillB': 0.81, 'fuel_L': 80.0, 'hvac_shed_steps': 52, 'min_reserve_margin': -0.0}
+reserve requirement full plant (kWh): 35.78947368421053

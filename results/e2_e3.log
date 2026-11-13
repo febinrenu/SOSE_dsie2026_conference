@@ -1,0 +1,52 @@
+900 tasks
+  20/900 tasks, 68s
+  40/900 tasks, 115s
+  60/900 tasks, 172s
+  80/900 tasks, 220s
+  100/900 tasks, 273s
+  120/900 tasks, 326s
+  140/900 tasks, 376s
+  160/900 tasks, 428s
+  180/900 tasks, 480s
+  200/900 tasks, 534s
+  220/900 tasks, 583s
+  240/900 tasks, 637s
+  260/900 tasks, 689s
+  280/900 tasks, 748s
+  300/900 tasks, 792s
+  320/900 tasks, 845s
+  340/900 tasks, 910s
+  360/900 tasks, 969s
+  380/900 tasks, 1015s
+  400/900 tasks, 1063s
+  420/900 tasks, 1120s
+  440/900 tasks, 1164s
+  460/900 tasks, 1228s
+  480/900 tasks, 1282s
+  500/900 tasks, 1329s
+  520/900 tasks, 1365s
+  540/900 tasks, 1411s
+  560/900 tasks, 1463s
+  580/900 tasks, 1515s
+  600/900 tasks, 1568s
+  620/900 tasks, 1618s
+  640/900 tasks, 1665s
+  660/900 tasks, 1706s
+  680/900 tasks, 1761s
+  700/900 tasks, 1816s
+  720/900 tasks, 1870s
+  740/900 tasks, 1919s
+  760/900 tasks, 1974s
+900 tasks
+  resuming: 760 done, 140 to run
+  20/140 tasks, 164s
+  40/140 tasks, 324s
+  60/140 tasks, 454s
+  80/140 tasks, 588s
+  100/140 tasks, 714s
+  120/140 tasks, 835s
+  140/140 tasks, 1007s
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+done

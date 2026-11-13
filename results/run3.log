@@ -1,0 +1,94 @@
+E2/E3: 990 tasks
+  20/990 tasks, 188s
+  40/990 tasks, 356s
+  60/990 tasks, 527s
+  80/990 tasks, 698s
+  100/990 tasks, 855s
+  120/990 tasks, 1042s
+  140/990 tasks, 1189s
+  160/990 tasks, 1359s
+  180/990 tasks, 1515s
+  200/990 tasks, 1687s
+  220/990 tasks, 1864s
+  240/990 tasks, 2039s
+  260/990 tasks, 2223s
+  280/990 tasks, 2396s
+  300/990 tasks, 2585s
+  320/990 tasks, 2765s
+  340/990 tasks, 2971s
+  360/990 tasks, 3115s
+  380/990 tasks, 3296s
+  400/990 tasks, 3473s
+  420/990 tasks, 3632s
+  440/990 tasks, 3811s
+  460/990 tasks, 3980s
+  480/990 tasks, 4146s
+  500/990 tasks, 4315s
+  520/990 tasks, 4514s
+  540/990 tasks, 4672s
+  560/990 tasks, 4835s
+  580/990 tasks, 4969s
+  600/990 tasks, 5122s
+  620/990 tasks, 5301s
+  640/990 tasks, 5464s
+  660/990 tasks, 5650s
+  680/990 tasks, 5816s
+  700/990 tasks, 5992s
+  720/990 tasks, 6130s
+  740/990 tasks, 6301s
+  760/990 tasks, 6460s
+  780/990 tasks, 6664s
+  800/990 tasks, 6828s
+  820/990 tasks, 6989s
+  840/990 tasks, 7150s
+  860/990 tasks, 7333s
+  880/990 tasks, 7545s
+  900/990 tasks, 7727s
+  920/990 tasks, 7921s
+  940/990 tasks, 8104s
+  960/990 tasks, 8282s
+  980/990 tasks, 8494s
+  990/990 tasks, 8608s
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+E4 (P): 180 tasks
+  resuming: 360 done, 180 to run
+  20/180 tasks, 226s
+  40/180 tasks, 442s
+  60/180 tasks, 663s
+  80/180 tasks, 871s
+  100/180 tasks, 1088s

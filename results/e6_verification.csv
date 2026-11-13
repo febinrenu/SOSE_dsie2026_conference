@@ -1,0 +1,5 @@
+kind,n,trips,states_with_violation,reached_safe,violation_rate
+deficit,5896,3334,4921,0.4791383989145183,0.8346336499321574
+ok,8075,0,0,1.0,0.0
+ok_partial,3956,0,0,1.0,0.0
+old_only,2071,990,2071,0.5919845485272816,1.0
