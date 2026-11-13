@@ -351,9 +351,9 @@ def discussion(P, N):
     P.p("*Limitations.* The evidence comes from one simulated plant with illustrative "
         "parameters, 90 days, one hazard-model family and a time-limited open-source solver; "
         "other sectors have other stop sequences, and transition times, protection logic and "
-        "hazards need validation with plant engineers. *Reproducibility.* Code, scenarios, "
-        "raw results, the protocol, supplement S1 and scripts regenerating every number are "
-        "openly available at https://github.com/febinrenu/SOSE_dsie2026_conference.")
+        "hazards need validation with plant engineers. *Reproducibility.* Code, data, "
+        "protocol, supplement S1 and scripts regenerating every number are openly archived "
+        "at doi:10.5281/zenodo.24206879.")
 
 
 def conclusion(P, N):

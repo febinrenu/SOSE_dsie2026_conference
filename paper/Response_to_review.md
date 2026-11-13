@@ -75,7 +75,7 @@ The text names the closest related idea, a safety filter's backup plan.
   - Figure 2: required reserve and safety-load outage ticks added.
   - Figure 3: rebuilt as three panels with grayscale-safe markers.
 - **Reference dated 2027:** removed while trimming. ISO/IEC 9837:2026 (June 2026) has been verified.
-- **Reproducibility:** code, scenarios, raw results of all runs, the protocol and the scripts are public at https://github.com/febinrenu/SOSE_dsie2026_conference (linked from the paper).
+- **Reproducibility:** code, scenarios, raw results of all runs, the protocol and the scripts are public at https://github.com/febinrenu/SOSE_dsie2026_conference and archived on Zenodo (doi:10.5281/zenodo.24206879), which the paper cites.
 - **Supervisory architecture:** the Section 6 paragraph places the planner in a supervisory layer, with an independent check of (5)–(6) authorising transitions. PLCs with certified interlocks execute them; the planner does not replace them.
 - **Abstract:** now states the B2 trade-off, the effect of autonomy below the stop sequence and the soft-reserve finding. Overclaims have been removed.
 
@@ -101,7 +101,7 @@ Only edits that needed no new experiments were made; every number is unchanged. 
    - The degenerate bootstrap CI [0, 0] is gone. The text now reads: "No trip was observed for P in 90 days (one-sided 95 % Poisson upper bound 0.033 trips per day, 0.10 within each regime of 30 days)".
    - The abstract, the B2 and B6 sentences, the ablation sentence and the conclusion all say "no observed trip" rather than "0.000 per day".
 3. **Slack penalty and tree size (3.5).** Explained, not reformulated. The paper now says why slacks are charged per node (so a low-probability branch cannot hide a deficit). It concedes that the total penalty therefore depends on how the tree branches, and that penalising the largest normalised violation would avoid this. Testing that version needs re-runs, which we did not do.
-4. **Open vs. reproducible (5).** Done. The benchmark is described as reproducible, and code, scenarios, raw results, the protocol, supplement S1 and all scripts are now public at https://github.com/febinrenu/SOSE_dsie2026_conference; the paper's reproducibility statement links to it. An archival DOI (e.g. a Zenodo release) is still to be added.
+4. **Open vs. reproducible (5).** Done. The benchmark is described as reproducible, and code, scenarios, raw results, the protocol, supplement S1 and all scripts are now public at https://github.com/febinrenu/SOSE_dsie2026_conference; the paper's reproducibility statement cites the Zenodo archive. Release v1.0 is archived on Zenodo as doi:10.5281/zenodo.24206879, and the paper cites it.
 5. **Equations, weights and tree details (3.6, 7.1, 7.3).** Done.
    - **Table 2** gets an "Objective" row: backlog weights, reserve deficit 10⁵ per kWh, unserved load 10⁶ per kWh, switching, grid and diesel costs.
    - **Section 3.2** shows the battery and chilled-water balances, states that the COP is exogenous so (2) is linear, and describes the tree: K = 6 continuations of probability 0.95/K each, a 3-h total-loss stress branch with probability 0.05, rebuilt at every re-plan.
@@ -135,4 +135,3 @@ Only edits that needed no new experiments were made; every number is unchanged. 
 - A max-normalised slack formulation, or a test of how sensitive results are to the tree (3.5).
 - Expanding Table 1 to 10–15 individual papers (6.1); no space within 10 pages.
 - Extra simulator-validation tables (4.5): coverage of configurations, deficit distributions, peak discharge.
-- An archival DOI for the repository (5); the repository itself is public.

@@ -5,6 +5,7 @@ type: software
 version: "1.0"
 date-released: 2026-11-14
 license: MIT
+doi: 10.5281/zenodo.24206878
 repository-code: "https://github.com/febinrenu/SOSE_dsie2026_conference"
 authors:
   - family-names: Renu

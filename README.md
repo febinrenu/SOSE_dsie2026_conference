@@ -1,5 +1,7 @@
 # Beyond Failure Prevention: Reserve-Constrained Operating-Mode Planning for Smart Manufacturing under Compound Utility Disruptions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24206878.svg)](https://doi.org/10.5281/zenodo.24206878)
+
 This repository holds the code, data and manuscript for our DSIE 2026 paper (IOS Press, *Frontiers in Artificial Intelligence and Applications*).
 
 **Authors:** Febin K Renu (corresponding author, febink@karunya.edu.in), Johann Shoni George, Rishi Jayanath A, Adwaith Sajikumar, G. Naveen Sundar and D. Narmadha.
@@ -60,4 +62,7 @@ The plant parameters are illustrative engineering values of realistic magnitude,
 
 ## Citation
 
-GitHub's "Cite this repository" button and [`CITATION.cff`](CITATION.cff) give the citation for this repository. Every release is archived on Zenodo with a DOI.
+GitHub's "Cite this repository" button and [`CITATION.cff`](CITATION.cff) give the citation for this repository. Every release is archived on Zenodo:
+
+- version 1.0 (the version used in the paper): [doi:10.5281/zenodo.24206879](https://doi.org/10.5281/zenodo.24206879)
+- all versions: [doi:10.5281/zenodo.24206878](https://doi.org/10.5281/zenodo.24206878)
