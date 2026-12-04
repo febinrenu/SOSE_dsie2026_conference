@@ -7,6 +7,9 @@ This repository holds the code, data and manuscript for our DSIE 2026 paper (IOS
 **Authors:** Febin K Renu (corresponding author, febink@karunya.edu.in), Johann Shoni George, Rishi Jayanath A, Adwaith Sajikumar, G. Naveen Sundar and D. Narmadha.
 Department of Computer Science and Engineering, Karunya Institute of Technology and Sciences, Coimbatore, India.
 
+> Paper page: [febin-renu.vercel.app/research/beyond-failure-prevention](https://febin-renu.vercel.app/research/beyond-failure-prevention)  
+> Part of the portfolio of [Febin K Renu](https://febin-renu.vercel.app).
+
 ## In short
 
 Sometimes electricity, cooling, compressed air and material supply fail together, as in the 2021 Guangdong and 2022 Sichuan power cuts. A plant then has to choose which functions to keep running. It also has to stay able to stop its machines safely, and for injection-molding machines a controlled stop itself takes time, power and cooling.
